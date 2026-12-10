@@ -88,6 +88,7 @@ h2{font-size:clamp(37px,4vw,54px);letter-spacing:-.035em;margin-bottom:0}
 .detail{border-top:1px solid var(--line);padding-top:18px}
 .detail h3{font-size:23px;margin:16px 0 12px}
 .detail p,.detail address{font-size:13px;font-style:normal;color:#758173;line-height:1.9;margin:0}
+.address-link:hover{text-decoration:underline;text-underline-offset:3px}
 .detail a{display:inline-block;margin-top:12px;font-size:13px;font-weight:700}
 .sample-note{align-self:end;margin:0}
 @media(max-width:800px){

@@ -3,24 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore the seasonal, comfort-filled menu at Country Side.">
-  <title>Our Menu | Country Side</title>
+  <meta name="description" content="Explore the seasonal, comfort-filled menu at Country Side." data-nl-content="Ontdek de seizoensgerechten en vertrouwde favorieten op de kaart van Country Side.">
+  <title data-nl="Onze kaart | Country Side">Our Menu | Country Side</title>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="announcement">A little slower, a little sweeter. <span>Come on in.</span></div>
+  <div class="announcement"><span data-nl="Even rustig aan, geniet van het moment.">A little slower, a little sweeter.</span> <span data-nl="Kom gezellig binnen.">Come on in.</span></div>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Country Side home">
+      <a class="brand" href="index.html" aria-label="Country Side home" data-nl-aria-label="Country Side startpagina">
         <span class="brand-icon" aria-hidden="true">✳</span>
-        <span>country<span class="brand-light">side</span><small>GOOD FOOD, GOOD COMPANY</small></span>
+        <span>country<span class="brand-light">side</span><small data-nl="LEKKER ETEN, GOED GEZELSCHAP">GOOD FOOD, GOOD COMPANY</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu <span aria-hidden="true">☰</span></button>
-      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Our menu</a>
-        <a href="contact.html">Find us</a>
-        <a class="nav-cta" href="contact.html">Come say hello <span aria-hidden="true">↗</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation" data-nl-aria-label="Hoofdnavigatie">
+        <a href="index.html" aria-current="page" data-nl="Onze kaart">Our menu</a>
+        <a href="contact.html" data-nl="Contact">Find us</a>
+        <a class="nav-cta" href="contact.html"><span data-nl="Kom gezellig langs">Come say hello</span> <span aria-hidden="true">↗</span></a>
+        <div class="language-switch" role="group" aria-label="Language" data-nl-aria-label="Taal"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="nl" aria-pressed="false">NL</button></div>
       </nav>
     </div>
   </header>
@@ -29,79 +30,79 @@
     <section class="hero">
       <div class="hero-image" aria-hidden="true"></div>
       <div class="hero-content wrap">
-        <p class="eyebrow hero-eyebrow"><span></span> MADE WITH CARE, SERVED WITH LOVE</p>
-        <h1>Good food.<br><em>Good mood.</em></h1>
-        <p>Gather around our table for familiar favorites, fresh ingredients, and a little taste of the countryside.</p>
-        <a class="button button-light" href="#menu">Explore the menu <span aria-hidden="true">↓</span></a>
+        <p class="eyebrow hero-eyebrow"><span></span> <span data-nl="MET ZORG GEMAAKT, MET LIEFDE GESERVEERD">MADE WITH CARE, SERVED WITH LOVE</span></p>
+        <h1><span data-nl="Lekker eten.">Good food.</span><br><em data-nl="Goed humeur.">Good mood.</em></h1>
+        <p data-nl="Schuif aan voor vertrouwde favorieten, verse ingrediënten en een vleugje platteland.">Gather around our table for familiar favorites, fresh ingredients, and a little taste of the countryside.</p>
+        <a class="button button-light" href="#menu"><span data-nl="Bekijk de kaart">Explore the menu</span> <span aria-hidden="true">↓</span></a>
       </div>
       <div class="hero-stamp" aria-hidden="true">FRESHLY MADE<br><span>✳</span><br>EVERY DAY</div>
     </section>
 
     <section class="intro wrap" id="menu">
       <div>
-        <p class="eyebrow"><span></span> SOMETHING FOR EVERYONE</p>
-        <h2>Pull up a chair.</h2>
+        <p class="eyebrow"><span></span> <span data-nl="VOOR IEDER WAT WILS">SOMETHING FOR EVERYONE</span></p>
+        <h2 data-nl="Schuif gezellig aan.">Pull up a chair.</h2>
       </div>
-      <p>From slow mornings to long lunches, there’s always something good on the table. Take a look at what we’re serving up.</p>
+      <p data-nl="Van rustige ochtenden tot uitgebreide lunches: er staat altijd iets lekkers op tafel. Bekijk wat we serveren.">From slow mornings to long lunches, there’s always something good on the table. Take a look at what we’re serving up.</p>
     </section>
 
     <div class="menu-nav-wrap">
-      <nav class="menu-nav wrap" aria-label="Menu categories">
-        <a href="#breakfast">Breakfast & brunch <span>01</span></a>
-        <a href="#lunch">Lunch favorites <span>02</span></a>
-        <a href="#drinks">Something to sip <span>03</span></a>
+      <nav class="menu-nav wrap" aria-label="Menu categories" data-nl-aria-label="Categorieën op de kaart">
+        <a href="#breakfast"><span data-nl="Ontbijt &amp; brunch">Breakfast &amp; brunch</span> <span>01</span></a>
+        <a href="#lunch"><span data-nl="Lunchfavorieten">Lunch favorites</span> <span>02</span></a>
+        <a href="#drinks"><span data-nl="Iets te drinken">Something to sip</span> <span>03</span></a>
       </nav>
     </div>
 
     <div class="menu-content wrap">
       <section class="menu-section" id="breakfast">
         <div class="section-heading">
-          <div><p class="eyebrow"><span></span> THE BEST KIND OF MORNING</p><h2>Breakfast & brunch</h2><p>Good mornings start here.</p></div>
+          <div><p class="eyebrow"><span></span> <span data-nl="EEN GOED BEGIN VAN DE DAG">THE BEST KIND OF MORNING</span></p><h2 data-nl="Ontbijt &amp; brunch">Breakfast &amp; brunch</h2><p data-nl="Een goede ochtend begint hier.">Good mornings start here.</p></div>
           <span class="section-number">01 / 03</span>
         </div>
         <div class="menu-grid">
-          <article class="menu-item"><div><h3>Country breakfast</h3><span>$14</span></div><p>Two eggs your way, crispy potatoes, sourdough toast &amp; a little greens.</p><small>THE HOUSE FAVORITE</small></article>
-          <article class="menu-item"><div><h3>Buttermilk pancakes</h3><span>$12</span></div><p>Fluffy pancakes, whipped butter, seasonal berries &amp; maple syrup.</p></article>
-          <article class="menu-item"><div><h3>Garden toast</h3><span>$13</span></div><p>Avocado, garden herbs, pickled onion &amp; a sunny egg on sourdough.</p></article>
-          <article class="menu-item"><div><h3>Farmhouse granola</h3><span>$10</span></div><p>Toasted oats, creamy yogurt, fresh fruit &amp; a drizzle of honey.</p></article>
+          <article class="menu-item"><div><h3 data-nl="Boerenontbijt">Country breakfast</h3><span>$14</span></div><p data-nl="Twee eitjes naar keuze, krokante aardappeltjes, zuurdesemtoast en wat groen.">Two eggs your way, crispy potatoes, sourdough toast &amp; a little greens.</p><small data-nl="FAVORIET VAN HET HUIS">THE HOUSE FAVORITE</small></article>
+          <article class="menu-item"><div><h3 data-nl="Karnemelkpannenkoekjes">Buttermilk pancakes</h3><span>$12</span></div><p data-nl="Luchtige pannenkoekjes, opgeklopte boter, seizoensbessen en ahornsiroop.">Fluffy pancakes, whipped butter, seasonal berries &amp; maple syrup.</p></article>
+          <article class="menu-item"><div><h3 data-nl="Groentetoast">Garden toast</h3><span>$13</span></div><p data-nl="Avocado, tuinkruiden, ingelegde ui en een spiegelei op zuurdesembrood.">Avocado, garden herbs, pickled onion &amp; a sunny egg on sourdough.</p></article>
+          <article class="menu-item"><div><h3 data-nl="Boerengranola">Farmhouse granola</h3><span>$10</span></div><p data-nl="Geroosterde haver, romige yoghurt, vers fruit en een beetje honing.">Toasted oats, creamy yogurt, fresh fruit &amp; a drizzle of honey.</p></article>
         </div>
       </section>
 
       <section class="menu-section" id="lunch">
         <div class="section-heading">
-          <div><p class="eyebrow"><span></span> STAY A LITTLE LONGER</p><h2>Lunch favorites</h2><p>Made for lingering around the table.</p></div>
+          <div><p class="eyebrow"><span></span> <span data-nl="BLIJF NOG EVEN ZITTEN">STAY A LITTLE LONGER</span></p><h2 data-nl="Lunchfavorieten">Lunch favorites</h2><p data-nl="Om lekker lang aan tafel te blijven.">Made for lingering around the table.</p></div>
           <span class="section-number">02 / 03</span>
         </div>
         <div class="menu-grid">
-          <article class="menu-item"><div><h3>The countryside sandwich</h3><span>$15</span></div><p>Roast chicken, cheddar, crisp lettuce &amp; herb mayo on toasted sourdough.</p><small>THE HOUSE FAVORITE</small></article>
-          <article class="menu-item"><div><h3>Tomato &amp; basil soup</h3><span>$11</span></div><p>Slow-roasted tomatoes, fresh basil &amp; a generous slice of crusty bread.</p></article>
-          <article class="menu-item"><div><h3>Harvest bowl</h3><span>$14</span></div><p>Seasonal vegetables, grains, leafy greens &amp; lemon tahini dressing.</p></article>
-          <article class="menu-item"><div><h3>Classic grilled cheese</h3><span>$12</span></div><p>Three melty cheeses on golden sourdough, served with a little salad.</p></article>
+          <article class="menu-item"><div><h3 data-nl="Broodje Country Side">The countryside sandwich</h3><span>$15</span></div><p data-nl="Gebraden kip, cheddar, knapperige sla en kruidenmayonaise op geroosterd zuurdesembrood.">Roast chicken, cheddar, crisp lettuce &amp; herb mayo on toasted sourdough.</p><small data-nl="FAVORIET VAN HET HUIS">THE HOUSE FAVORITE</small></article>
+          <article class="menu-item"><div><h3 data-nl="Tomaten-basilicumsoep">Tomato &amp; basil soup</h3><span>$11</span></div><p data-nl="Langzaam geroosterde tomaten, verse basilicum en een flinke snee knapperig brood.">Slow-roasted tomatoes, fresh basil &amp; a generous slice of crusty bread.</p></article>
+          <article class="menu-item"><div><h3 data-nl="Oogstbowl">Harvest bowl</h3><span>$14</span></div><p data-nl="Seizoensgroenten, granen, bladgroenten en een dressing van citroen en tahin.">Seasonal vegetables, grains, leafy greens &amp; lemon tahini dressing.</p></article>
+          <article class="menu-item"><div><h3 data-nl="Klassieke kaastosti">Classic grilled cheese</h3><span>$12</span></div><p data-nl="Drie soorten gesmolten kaas op goudbruin zuurdesembrood, met een kleine salade.">Three melty cheeses on golden sourdough, served with a little salad.</p></article>
         </div>
       </section>
 
       <section class="menu-section" id="drinks">
         <div class="section-heading">
-          <div><p class="eyebrow"><span></span> SIP, SAVOR, REPEAT</p><h2>Something to sip</h2><p>A little something to make your day.</p></div>
+          <div><p class="eyebrow"><span></span> <span data-nl="NEEM EEN SLOKJE EN GENIET">SIP, SAVOR, REPEAT</span></p><h2 data-nl="Iets te drinken">Something to sip</h2><p data-nl="Iets lekkers voor elk moment.">A little something to make your day.</p></div>
           <span class="section-number">03 / 03</span>
         </div>
         <div class="menu-grid">
-          <article class="menu-item"><div><h3>Freshly brewed coffee</h3><span>$4</span></div><p>A comforting cup of our house blend, brewed fresh throughout the day.</p></article>
-          <article class="menu-item"><div><h3>Honey lavender latte</h3><span>$6</span></div><p>Espresso, steamed milk, floral lavender &amp; a touch of honey.</p></article>
-          <article class="menu-item"><div><h3>House lemonade</h3><span>$5</span></div><p>Bright, refreshing &amp; made with freshly squeezed lemons.</p></article>
-          <article class="menu-item"><div><h3>Pot of tea</h3><span>$4</span></div><p>Take your pick from our selection of cozy, aromatic teas.</p></article>
+          <article class="menu-item"><div><h3 data-nl="Vers gezette koffie">Freshly brewed coffee</h3><span>$4</span></div><p data-nl="Een verwarmend kopje van onze huismelange, de hele dag vers gezet.">A comforting cup of our house blend, brewed fresh throughout the day.</p></article>
+          <article class="menu-item"><div><h3 data-nl="Honing-lavendellatte">Honey lavender latte</h3><span>$6</span></div><p data-nl="Espresso, opgeschuimde melk, geurige lavendel en een vleugje honing.">Espresso, steamed milk, floral lavender &amp; a touch of honey.</p></article>
+          <article class="menu-item"><div><h3 data-nl="Huisgemaakte limonade">House lemonade</h3><span>$5</span></div><p data-nl="Fris en verkwikkend, gemaakt met versgeperste citroenen.">Bright, refreshing &amp; made with freshly squeezed lemons.</p></article>
+          <article class="menu-item"><div><h3 data-nl="Potje thee">Pot of tea</h3><span>$4</span></div><p data-nl="Kies uit onze selectie heerlijke, geurige theesoorten.">Take your pick from our selection of cozy, aromatic teas.</p></article>
         </div>
       </section>
-      <p class="menu-note">Please let us know about any allergies or dietary requirements. Menu items and prices are fictional examples.</p>
+      <p class="menu-note" data-nl="Laat het ons weten als je allergieën of dieetwensen hebt. De gerechten en prijzen zijn fictieve voorbeelden.">Please let us know about any allergies or dietary requirements. Menu items and prices are fictional examples.</p>
     </div>
 
     <section class="visit-banner">
-      <div class="wrap visit-inner"><div><p class="eyebrow"><span></span> THERE’S ALWAYS ROOM AT OUR TABLE</p><h2>See you soon<span>.</span></h2><p>Good food is even better together.</p></div><a class="button button-dark" href="contact.html">Plan your visit <span aria-hidden="true">↗</span></a></div>
+      <div class="wrap visit-inner"><div><p class="eyebrow"><span></span> <span data-nl="ER IS ALTIJD EEN PLEKJE AAN TAFEL">THERE’S ALWAYS ROOM AT OUR TABLE</span></p><h2><span data-nl="Tot snel">See you soon</span><span>.</span></h2><p data-nl="Samen smaakt lekker eten nog beter.">Good food is even better together.</p></div><a class="button button-dark" href="contact.html"><span data-nl="Plan je bezoek">Plan your visit</span> <span aria-hidden="true">↗</span></a></div>
     </section>
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-icon" aria-hidden="true">✳</span><span>country<span class="brand-light">side</span><small>GOOD FOOD, GOOD COMPANY</small></span></a><p>Good food. Good company. Good days.</p><div><a href="index.html">Menu</a><a href="contact.html">Contact</a></div></div>
-    <div class="wrap footer-bottom"><span>© <span data-year></span> Country Side</span><span>MADE FOR SLOWER MOMENTS</span></div>
+    <div class="wrap footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-icon" aria-hidden="true">✳</span><span>country<span class="brand-light">side</span><small data-nl="LEKKER ETEN, GOED GEZELSCHAP">GOOD FOOD, GOOD COMPANY</small></span></a><p data-nl="Lekker eten. Goed gezelschap. Fijne dagen.">Good food. Good company. Good days.</p><div><a href="index.html" data-nl="Kaart">Menu</a><a href="contact.html">Contact</a></div></div>
+    <div class="wrap footer-bottom"><span>© <span data-year></span> Country Side</span><span data-nl="GEMAAKT VOOR RUSTIGE MOMENTEN">MADE FOR SLOWER MOMENTS</span></div>
   </footer>
 </body>
 </html>

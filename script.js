@@ -37,7 +37,7 @@ document.querySelectorAll('[data-language]').forEach((button) => {
   });
 });
 
-setLanguage(localStorage.getItem('country-side-language') === 'nl' ? 'nl' : 'en');
+setLanguage(localStorage.getItem('country-side-language') || 'nl');
 
 toggle.addEventListener('click', () => {
   const isOpen = toggle.getAttribute('aria-expanded') === 'true';
